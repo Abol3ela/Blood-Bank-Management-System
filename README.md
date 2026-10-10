@@ -26,14 +26,14 @@ This project is developed collaboratively by our awesome team:
 
 *   **Abu-el-Ela & Ahmed (Integration)**
 *   **Pavly (GUI Development)**
-*   **Amira & Basmala (Database & SQL)**
+*   **Amira (Team Leader) & Basmala (Database & SQL)**
 *   **Ehab & Aya (ERD & System Design)**
 *   **Estabraq (Documentation & Reporting)**
 
 ## ⚙️ How to Run the Project
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YourUsername/Library-Management-System.git](https://github.com/YourUsername/Library-Management-System.git)
+    git clone [https://github.com/Abol3ela/Library-Management-System.git](https://github.com/YourUsername/Library-Management-System.git)
     ```
 2.  **Setup the Database:**
     *   Open Microsoft SQL Server Management Studio (SSMS).
